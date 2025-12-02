@@ -1,0 +1,17 @@
+{
+  "name": "@lattice/server",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@lattice/proto": "workspace:*",
+    "fastify": "^4.26.0",
+    "@fastify/websocket": "^10.0.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
